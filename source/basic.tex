@@ -3500,7 +3500,7 @@ program has undefined behavior if:
   non-static member function of the object\ubdef{lifetime.outside.pointer.member}, or
 \item
   the pointer is converted\iref{conv.ptr,expr.static.cast} to a pointer
-  to a virtual base class or to a base class thereof, or
+  to a virtual base class\ubdef{lifetime.outside.pointer.virtual} or to a base class thereof, or
 \item
   the pointer is used as the operand of a
   \keyword{dynamic_cast}\iref{expr.dynamic.cast}\ubdef{lifetime.outside.pointer.dynamic.cast}.
