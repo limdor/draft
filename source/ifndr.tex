@@ -201,24 +201,6 @@ auto n = decltype(a)::b;        // IFNDR, more than one unnamed enum definition 
 \end{codeblocktu}
 \end{example}
 
-\ifndrdescription{basic.contract.vastart.contract.predicate}
-
-\pnum
-The use of \tcode{va_start}\iref{cstdarg.syn}
-within the predicate of a contract assertion
-is ill-formed, no diagnostic required.
-
-\pnum
-\begin{example}
-\begin{codeblock}
-void f(...)
-{
-  va_list args;
-  contract_assert((va_start(const_cast<decltype(args)>(args)), true))   // IFNDR
-}
-\end{codeblock}
-\end{example}
-
 \ifndrdescription{class.member.lookup.name.refers.diff.decl}
 
 \pnum
