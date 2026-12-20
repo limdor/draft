@@ -92,28 +92,6 @@ auto x = g();   // IFNDR, function \tcode{g} is used but not defined in this tra
 \end{codeblock}
 \end{example}
 
-\ifndrdescription{basic.def.odr.injected.match}
-
-\pnum
-Defining a definable item \tcode{D}
-with an injected declaration\iref{expr.const.reflect}
-in one translation unit and
-a definition in a different translation unit
-when \tcode{D} is not attached to a named module
-or neither definition is reachable from the other
-is ill-formed, no diagnostic required.
-
-\pnum
-\begin{example}
-\begin{codeblocktu}{Translation unit \#1}
-struct S;
-consteval { std::meta::define_aggregate(^^S, {}); }     // \#1
-\end{codeblocktu}
-\begin{codeblocktu}{Translation unit \#2}
-struct S {};    // IFNDR, definition here, injected declaration at \#1
-\end{codeblocktu}
-\end{example}
-
 \ifndrdescription{basic.def.odr.maximum.one.def}
 
 \pnum
@@ -150,7 +128,6 @@ in different translation units
 of a definable item \tcode{D}
 where
 \begin{itemize}
-\item \tcode{D} is not defined by an injected declaration\iref{expr.const.reflect},
 \item \tcode{D} is not an inline or templated function or variable, and
 \item \tcode{D} is not attached to a named module or the declarations are not reachable from one another,
 \end{itemize}
