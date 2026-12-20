@@ -5905,7 +5905,7 @@ side effect on a memory location\iref{intro.memory} is unsequenced
 relative to either another side effect on the same memory location or
 a value computation using the value of any object in the same memory location,
 and they are not potentially concurrent\iref{intro.multithread},
-the behavior is undefined.
+the behavior is undefined\ubdef{intro.execution.unsequenced.modification}.
 \begin{note}
 The next subclause imposes similar, but more complex restrictions on
 potentially concurrent computations.
