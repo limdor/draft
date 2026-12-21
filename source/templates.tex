@@ -1876,7 +1876,7 @@ after substituting \tcode{A$_1$, A$_2$, ..., A$_n$} for
 \tcode{C}{'s} respective template parameters in the
 parameter mappings in each atomic constraint.
 If any such substitution results in an invalid type or expression,
-the program is ill-formed; no diagnostic is required.
+the program is ill-formed; no diagnostic is required\ifndrdef{temp.constr.normal.invalid}.
 \begin{example}
 \begin{codeblock}
 template<typename T> concept A = T::value || true;
