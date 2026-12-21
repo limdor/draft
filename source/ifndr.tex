@@ -393,24 +393,6 @@ extern S* p;
 \end{codeblocktu}
 \end{example}
 
-\ifndrdescription{dcl.attr.indet.mismatched.declarations}
-
-\pnum
-If two first declarations of a function
-declare a function parameter with
-mismatched uses of the \tcode{indeterminate} attribute,
-the program is ill-formed, no diagnostic required.
-
-\pnum
-\begin{example}
-\begin{codeblocktu}{Translation unit \#1}
-int h(int x [[indeterminate]]); // IFNDR, mismatched \tcode{[[indeterminate]]} to other first declaration of \tcode{h}
-\end{codeblocktu}
-\begin{codeblocktu}{Translation unit \#2}
-int h(int x);                   // IFNDR, mismatched \tcode{[[indeterminate]]} to other first declaration of \tcode{h}
-\end{codeblocktu}
-\end{example}
-
 \ifndrdescription{dcl.attr.noreturn.trans.unit.mismatch}
 
 \pnum
